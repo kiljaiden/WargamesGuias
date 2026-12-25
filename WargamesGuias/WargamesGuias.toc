@@ -1,0 +1,33 @@
+## Interface: 30300
+## Title: |cfff2bd52Guías|r Wargames
+## Notes: Guías de profesiones, clases y reputaciones del foro de UltimoWoW, con rastreador y comunidad para compartir guías. /guias
+## Author: Don Arequipa
+## Version: 1.2.0
+## IconTexture: Interface\AddOns\WargamesGuias\Media\Logo
+## X-Dedicatoria: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## SavedVariables: WargamesGuiasDB
+## SavedVariablesPerCharacter: WargamesGuiasPJ
+
+Canal.lua
+Letra.lua
+Core.lua
+Motor\Biblioteca.lua
+Motor\Serial.lua
+Motor\Personaje.lua
+Motor\Progreso.lua
+Motor\Red.lua
+Motor\Chat.lua
+Datos\Profesiones.lua
+Datos\Recoleccion.lua
+Datos\Utiles.lua
+Datos\Clases.lua
+Datos\Builds.lua
+Datos\Reputaciones.lua
+UI\Kit.lua
+UI\Ventana.lua
+UI\Lector.lua
+UI\Paginas.lua
+UI\Dialogos.lua
+UI\Editor.lua
+UI\Rastreador.lua
+UI\Minimapa.lua
