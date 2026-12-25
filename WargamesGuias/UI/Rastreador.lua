@@ -223,3 +223,18 @@ end
 -- la ventana de profesión tarda un instante en abrirse o cerrarse del todo
 G:Escuchar("profesion", function() G:After(0.2, function() R:Pintar() end) end)
 G:AlEntrar(function() G:After(3, function() R:Pintar() end) end)
+
+-- Sitios de las ventanas flotantes: JaidenUI+ los lee y los reparte para que nada se pise.
+-- Cada uno: { id, nombre, ctx = "siempre"|"banda"|"jcj"|"mundo", w, h, marco(), esc(), leer(), poner(pos) }; pos = { punto, relativo, x, y } o nil (de serie)
+do
+	local E = _G.WargamesEstilo or {}; _G.WargamesEstilo = E; E.sitios = E.sitios or {}
+	E.sitios.WargamesGuias = function()
+		if not G.db then return {} end
+		local d = G.db.rastreador
+		return { { id = "rastreador", nombre = "Rastreador de la guía", ctx = "mundo", w = 270, h = 150, marco = function() return F end, esc = function() return 1 end,
+			leer = function() return d.pos end, poner = function(p)
+				d.pos = p
+				if F then F:ClearAllPoints(); if p then F:SetPoint(p[1], UIParent, p[2], p[3], p[4]) else F:SetPoint("RIGHT", -60, 60) end end
+			end } }
+	end
+end

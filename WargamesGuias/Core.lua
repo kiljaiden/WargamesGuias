@@ -201,7 +201,7 @@ G:On("ADDON_LOADED", function(name)
 	WargamesGuiasDB = Merge(WargamesGuiasDB or {}, G.DEFAULTS)
 	WargamesGuiasPJ = Merge(WargamesGuiasPJ or {}, G.PJ_DEFAULTS)
 	G.db, G.pj = WargamesGuiasDB, WargamesGuiasPJ
-	if ns.Letra then ns.Letra:Init(function() return G.db.letra end) end
+	if ns.Letra then ns.Letra.hayBarras = true; ns.Letra:Init(function() return G.db.letra end) end
 	for _, fn in ipairs(alCargar) do fn() end
 end)
 G:On("PLAYER_LOGIN", function()

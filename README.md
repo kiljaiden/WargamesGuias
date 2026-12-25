@@ -6,10 +6,10 @@
 
 Las guías que buscas en el foro, dentro del juego y adaptadas a tu nivel y a tus materiales.
 
-![versión](https://img.shields.io/badge/versión-1.2.0-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-1.2.1-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 1.2.0](https://github.com/kiljaiden/WargamesGuias/releases/latest)**
+> **[Descargar la versión 1.2.1](https://github.com/kiljaiden/WargamesGuias/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Guías Wargames en el juego" width="900">

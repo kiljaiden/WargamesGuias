@@ -2,7 +2,7 @@
 ## Title: |cfff2bd52Guías|r Wargames
 ## Notes: Guías de profesiones, clases y reputaciones del foro de UltimoWoW, con rastreador y comunidad para compartir guías. /guias
 ## Author: Don Arequipa
-## Version: 1.2.0
+## Version: 1.2.1
 ## IconTexture: Interface\AddOns\WargamesGuias\Media\Logo
 ## X-Dedicatoria: Creado por Don Arequipa - Líder de la Comunidad Wargames
 ## SavedVariables: WargamesGuiasDB
