@@ -11,6 +11,10 @@ Las guías que buscas en el foro, dentro del juego y adaptadas a tu nivel y a tu
 > [!NOTE]
 > **[Descargar la versión 1.2.0](https://github.com/kiljaiden/WargamesGuias/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Guías Wargames en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Guías incluidas
